@@ -18,9 +18,9 @@
     "txnamStored": 10,
     "totalStored": 100
   },
-  "startedAt": "2026-11-29T05:52:59.094Z",
-  "finishedAt": "2026-11-29T05:53:26.619Z",
-  "lastSuccessAt": "2026-11-29T05:53:26.619Z",
+  "startedAt": "2026-11-30T06:30:55.293Z",
+  "finishedAt": "2026-11-30T06:31:22.269Z",
+  "lastSuccessAt": "2026-11-30T06:31:22.269Z",
   "consecutiveFailures": 0,
   "warnings": [
     "Skipping Spiderum source https://spiderum.com/nguoi-dung/spiderum: Request failed for https://spiderum.com/nguoi-dung/spiderum: 403",
